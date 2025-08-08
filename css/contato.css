@@ -1,0 +1,58 @@
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagemFormulario {
+    align-self: center;
+    transform: translateY(-100px);  /* Move elemento independente sem interferir nos outros */
+}
+
+form {
+    display: flex;
+    width: 100%;
+    max-width: 350px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+form h3 {
+    color: black;
+    text-align: left;
+    margin-bottom: 5px;
+    font-size: 1.3rem;
+}
+
+form select {
+    width: 100%;
+    padding: 0.45rem;   
+}
+
+form input[type="button"] {
+    margin-left: auto;
+    padding: 0.30rem;
+    width: 100%;
+    max-width: 200px;
+    background-color: #1351d8;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+form input[type="button"]:hover {
+    background-color: #003470;
+}
+
+.formularioCampo {
+    width: 100%;
+    display: flex;
+    /* max-width: calc(100% + 8px + 0.028125); */
+}
+
+.formularioCampo input {
+    width: 100%;
+    padding: 0.45rem;
+}
